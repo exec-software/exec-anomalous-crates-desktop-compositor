@@ -17,9 +17,9 @@ path = "src/lib.rs"
 
 [dependencies]
 anomalous-window-surface.workspace = true
-anomalous-desktop-workspace = { path = "../anomalous-desktop-workspace" }
-anomalous-desktop-theme = { path = "../anomalous-desktop-theme" }
+anomalous-desktop-workspace = { path = "../desktop-workspace" }
+anomalous-desktop-theme = { path = "../desktop-theme" }
 
 [dev-dependencies]
-anomalous-editor-contract = { path = "../anomalous-editor-contract" }
+anomalous-editor-contract = { path = "../editor-contract" }
 anomalous-document-protocol.workspace = true
